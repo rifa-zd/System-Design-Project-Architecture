@@ -10,12 +10,12 @@ This folder contains the Business Process Model (BPMN 2.0) diagrams for various 
 
 *   **As-Is:** Current state CI/CD pipeline modeled based on the [reference architecture](https://docs.aws.amazon.com/images/prescriptive-guidance/latest/patterns/images/pattern-img/05ac2cad-408e-433f-8150-0a2b71f63cfd/images/6fa3dbef-88de-4b3f-ae41-dfa90256a058.png)
 
-![As-Is Pipeline](./as-is%20of%20CI-CD%20pipeline.svg)
+![As-Is Pipeline](./as-is_CI-CD.svg)
 
 
 *   **To-Be:** Greener CI/CD pipeline optimized for reduced carbon footprint **(Green Computing course project)**
 
-![To-Be Pipeline](./AWS%20Ci-CD.svg)
+![To-Be Pipeline](./to-be_CI-CD.svg)
 
 
 
